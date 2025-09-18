@@ -276,20 +276,5 @@ storybook-static/
 # Vercel
 .vercel
 
-# Netlify
-.netlify
-
-# Firebase
-.firebase/
-.firebaserc
-firebase-debug.log
-firebase-debug.*.log
-
-# Sentry
-.sentryclirc
-
-# Local development
-.env.development.local
-.env.test.local
-.env.production.local
-.vercel
+#non-esential external script used for development only
+external-scripts
